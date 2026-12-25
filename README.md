@@ -141,7 +141,7 @@ I'm interested in software engineering opportunities,
 backend development and collaborating on meaningful projects.
 
 - [LinkedIn](https://www.linkedin.com/in/suraj-kumar-9560suraj/)
-- [LeetCode]([YOUR_LEETCODE_URL](https://leetcode.com/u/suraj-kumar1/))
+- [LeetCode](https://leetcode.com/u/suraj-kumar1/)
 - [GitHub](https://github.com/suraj-kumar9560)
 
 ---
