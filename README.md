@@ -11,10 +11,10 @@ with Java and Spring Boot.
 </p>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/suraj-kumar-9560suraj/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="YOUR_LEETCODE_URL">
+  <a href="https://leetcode.com/u/suraj-kumar1/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
   <a href="https://github.com/suraj-kumar9560">
@@ -140,8 +140,8 @@ by implementing real-world applications using Core Java.
 I'm interested in software engineering opportunities,
 backend development and collaborating on meaningful projects.
 
-- [LinkedIn](YOUR_LINKEDIN_URL)
-- [LeetCode](YOUR_LEETCODE_URL)
+- [LinkedIn](https://www.linkedin.com/in/suraj-kumar-9560suraj/)
+- [LeetCode]([YOUR_LEETCODE_URL](https://leetcode.com/u/suraj-kumar1/))
 - [GitHub](https://github.com/suraj-kumar9560)
 
 ---
