@@ -84,9 +84,9 @@ with Java and Spring Boot.
 
 | Project | Description | Technology |
 |---------|-------------|------------|
-| Zimpy | E-commerce backend with authentication, authorization, cart and order management | Spring Boot, Spring Security, MySQL |
+| [Zimpy](https://zimpy.in/) | E-commerce backend with authentication, authorization, cart and order management | Spring Boot, Spring Security, MySQL |
 | [SystemDesign](https://github.com/suraj-kumar9560/SystemDesign) | 30 real-world Low-Level Design projects | Java, SOLID, Design Patterns |
-| WanderTrips | Travel management platform with REST APIs and admin features | FastAPI, MySQL, Next.js |
+| [WanderTrips](https://wandertrips.in/) | Travel management platform with REST APIs and admin features | FastAPI, MySQL, Next.js |
 | Spring Security Lab | Custom authentication, session management and security filters | Java, Spring Security |
 
 ---
